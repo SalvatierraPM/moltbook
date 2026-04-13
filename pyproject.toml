@@ -8,7 +8,7 @@ license = { text = "MIT" }
 authors = [{ name = "Your Name" }]
 
 dependencies = [
-  "httpx>=0.27",
+  "httpx>=0.28.1",
   "tenacity>=8.2",
   "pydantic>=2.6",
   "pandas>=2.1",
